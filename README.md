@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <b>| <a href="https://dagroup-pku.github.io/ReEmbody.github.io/">Project Page</a> | <a href="docs/PIPELINE.md">Pipeline</a> | <a href="examples/README.md">Examples</a> |</b>
+  <b>| <a href="https://dagroup-pku.github.io/ReEmbody.github.io/">Project Page</a> | <a href="https://arxiv.org/abs/2612.11007">arXiv</a> | <a href="https://huggingface.co/papers/2612.11007">HF Paper</a> | <a href="docs/PIPELINE.md">Pipeline</a> | <a href="examples/README.md">Examples</a> |</b>
 </p>
 
 <p align="center">
@@ -86,7 +86,7 @@ See [`docs/PIPELINE.md`](docs/PIPELINE.md) for stage commands and [`docs/ASSETS.
   author  = {Liu, Yichen and Lv, Guodong and Zhang, Yintianrun and Zhang, Quanwei and
              Li, Shilong and Zhang, Hongyu and Zhang, Kewei and Chen, Zhengzhe and
              Liu, Jiaming and Wang, Leixing and Ruan, Feixiang and Zhou, Daquan},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.11007},
   year    = {2026}
 }
 ```
